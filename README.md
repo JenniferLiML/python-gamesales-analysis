@@ -8,7 +8,6 @@ The main features include:
 - **Automated Currency Conversion**: Fetches the latest INR to HKD exchange rate automatically from a live API.
 - **Data Cleaning**: Handles missing values and cleans messy price data from the original CSV file.
 - **Popularity Analysis**: Ranks the top 15 most popular games based on the total number of user reviews.
-**Count game by genre**: count the games number by each genre.
 - **Pricing Strategy Analysis**: Analyzes and displays the distribution of game prices in HKD.
 
 ---
@@ -29,4 +28,4 @@ The main features include:
 **Execution:**
 To run the analysis, execute the following command in your terminal:
 ```bash
-python steam_sales.py
+python steam_analysis.py
